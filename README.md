@@ -1,7 +1,7 @@
 # munch 
 
 <!-- badges: start -->
-[![rcc](https://github.com/cynkra/munch/workflows/rcc/badge.svg)](https://github.com/cynkra/munch/actions)
+[![rcc](https://github.com/cynkra/munch/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/cynkra/munch/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
 Functions for working with the [historicized list of communes of Switzerland](https://www.bfs.admin.ch/bfs/de/home/grundlagen/agvch/historisiertes-gemeindeverzeichnis.html).
@@ -9,7 +9,7 @@ Functions for working with the [historicized list of communes of Switzerland](ht
 ## Static tables
 
 You do not need to install the package to use the mapping table.
-Head to <https://cynkra.github.io/munch/articles/data.html> to get an overview of readily available matching files.
+Head to <https://munch.cynkra.com/articles/data.html> to get an overview of readily available matching files.
 
 ## Installation
 
